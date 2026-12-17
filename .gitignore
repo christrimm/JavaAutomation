@@ -1,0 +1,7 @@
+﻿target/
+secret.properties
+**/secret.properties
+"*.log
+.idea/
+*.iml
+.vscode/

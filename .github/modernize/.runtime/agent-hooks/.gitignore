@@ -1,7 +1,1 @@
-# Credentials and config
-*.properties
-secret.properties
-*.env
-target/
-reports/
-*.html
+*
