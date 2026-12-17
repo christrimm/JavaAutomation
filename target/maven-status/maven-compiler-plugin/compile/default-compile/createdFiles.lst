@@ -1,0 +1,4 @@
+com\javapractice\framework\utils\DatabaseUtils.class
+com\javapractice\framework\pages\LoginPage.class
+com\javapractice\framework\utils\ConfigReader.class
+com\javapractice\framework\utils\TestDataFactory.class

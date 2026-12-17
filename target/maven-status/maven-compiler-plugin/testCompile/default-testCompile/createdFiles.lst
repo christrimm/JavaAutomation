@@ -1,0 +1,14 @@
+com\javapractice\tests\api\UserApi.class
+com\javapractice\tests\api\EventsApi.class
+com\javapractice\tests\database\ActorQueryTest.class
+com\javapractice\tests\api\BookingsApi.class
+com\javapractice\tests\database\BaseDatabaseTest.class
+com\javapractice\tests\step_definitions\ApiStepDefinitions.class
+com\javapractice\tests\step_definitions\LoginStepDefinitions.class
+com\javapractice\tests\api\AuthApi.class
+com\javapractice\tests\hooks\Hooks.class
+com\javapractice\tests\api\RegApi.class
+com\javapractice\tests\hooks\TestContext.class
+com\javapractice\tests\runners\RunCucumberTest.class
+com\javapractice\tests\database\SakilaConnectionTest.class
+com\javapractice\tests\api\BaseApi.class
